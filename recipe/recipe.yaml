@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 1.2.2
+  version: "1.3.0"
 
 package:
   name: odc-algo
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/odc-algo/odc_algo-${{ version }}.tar.gz
-  sha256: dbd2130290c558c37eda567aac870b2861c586102a0189ba122192cbf540e56f
+  sha256: b9deaf959c1f5011915f582a31ba5ab250856cd42a25bb7af5893ca7f0a330b8
 
 build:
   number: 0
